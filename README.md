@@ -23,20 +23,6 @@
 
 Мой основной pet-проект — Chatter, сервис коротких постов, в котором реализованы публикации, взаимодействие пользователей и модерация контента.
 
-## Проекты
-
-### Pet-проект
-
-- [Chatter](https://github.com/MariaKolyvanova/chatter) — веб-приложение с REST API для публикации коротких постов. Реализованы лента, ответы, лайки, репосты, подписки и инструменты модерации.
-
-### Учебные работы
-- [AgroPulse](https://github.com/MariaKolyvanova/AgroPulse) — веб-приложение (Spring MVC) для работы с финансовой отчётностью и ESG-показателями. Выпускная квалификационная работа.
-- [Apiary Assistant](https://github.com/MariaKolyvanova/ApiaryAssistant) — Android-приложение для голосового заполнения отчётов. Курсовая работа.
-- [ОргоМаркет](https://github.com/MariaKolyvanova/OrgoMarket) — сайт магазина органических продуктов. Курсовая работа.
-
-### Решения задач
-- [Algorithms and Data Structures](https://github.com/MariaKolyvanova/algorithms-and-data-structures) — решения задач по алгоритмам и структурам данных с LeetCode и CodeRun.
-
 ## Стек технологий
 
 <table>
@@ -112,6 +98,20 @@
     </td>
   </tr>
 </table>
+
+## Проекты
+
+### Pet-проект
+
+- [Chatter](https://github.com/MariaKolyvanova/chatter) — веб-приложение с REST API для публикации коротких постов. Реализованы лента, ответы, лайки, репосты, подписки и инструменты модерации.
+
+### Учебные работы
+- [AgroPulse](https://github.com/MariaKolyvanova/AgroPulse) — веб-приложение (Spring MVC) для работы с финансовой отчётностью и ESG-показателями. Выпускная квалификационная работа.
+- [Apiary Assistant](https://github.com/MariaKolyvanova/ApiaryAssistant) — Android-приложение для голосового заполнения отчётов. Курсовая работа.
+- [ОргоМаркет](https://github.com/MariaKolyvanova/OrgoMarket) — сайт магазина органических продуктов. Курсовая работа.
+
+### Решения задач
+- [Algorithms and Data Structures](https://github.com/MariaKolyvanova/algorithms-and-data-structures) — решения задач по алгоритмам и структурам данных с LeetCode и CodeRun.
 
 ## Курсы
 - <strong>JavaRush</strong> — Java Syntax, Java Core (2024).
