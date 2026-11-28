@@ -90,14 +90,6 @@
       <img align="middle" alt="Docker Compose" src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white">
     </td>
   </tr>
-  <tr>
-    <td valign="middle"><strong>Веб-технологии</strong></td>
-    <td valign="middle">
-      <img align="middle" alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-      <img align="middle" alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white">
-      <img align="middle" alt="Thymeleaf" src="https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white">
-    </td>
-  </tr>
 </table>
 
 ## Проекты
