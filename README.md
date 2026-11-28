@@ -1,5 +1,5 @@
 <h1 align="center">Мария Колыванова</h1>
-<p align="center">Java-разработчик</p>
+<p align="center">Java backend-разработчик</p>
 
 <p align="center">
     <a href="mailto:maria_kolyvanova@bk.ru">
@@ -47,7 +47,6 @@
       <img align="middle" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
       <img align="middle" alt="Hibernate" src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white">
       <img align="middle" alt="Liquibase" src="https://img.shields.io/badge/Liquibase-2962FF?style=for-the-badge&logo=liquibase&logoColor=white">
-      <img align="middle" alt="QueryDSL" src="https://img.shields.io/badge/QueryDSL-E36C09?style=for-the-badge">
     </td>
   </tr>
   <tr>
@@ -77,7 +76,6 @@
     <td valign="middle"><strong>Тестирование</strong></td>
     <td valign="middle">
       <img align="middle" alt="JUnit 5" src="https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white">
-      <img align="middle" alt="Mockito" src="https://img.shields.io/badge/Mockito-4A9B3F?style=for-the-badge">
       <img align="middle" alt="Testcontainers" src="https://img.shields.io/badge/Testcontainers-0DB7ED?style=for-the-badge&logo=docker&logoColor=white">
     </td>
   </tr>
