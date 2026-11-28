@@ -29,8 +29,9 @@
   <tr>
     <td valign="middle"><strong>Язык</strong></td>
     <td valign="middle">
-      <img align="middle" alt="Java" src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white">
-    </td>
+      <img align="middle" alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
+</td>
+
   </tr>
   <tr>
     <td valign="middle"><strong>Фреймворки</strong></td>
