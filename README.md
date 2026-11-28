@@ -41,6 +41,13 @@
       <img align="middle" alt="Spring Data JPA" src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white">
     </td>
   </tr>
+<tr>
+    <td valign="middle"><strong>Безопасность</strong></td>
+    <td valign="middle">
+      <img align="middle" alt="Spring Security" src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white">
+      <img align="middle" alt="JWT" src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white">
+    </td>
+  </tr>
   <tr>
     <td valign="middle"><strong>Базы данных и ORM</strong></td>
     <td valign="middle">
@@ -49,11 +56,12 @@
       <img align="middle" alt="Liquibase" src="https://img.shields.io/badge/Liquibase-2962FF?style=for-the-badge&logo=liquibase&logoColor=white">
     </td>
   </tr>
-  <tr>
-    <td valign="middle"><strong>Безопасность</strong></td>
+<tr>
+    <td valign="middle"><strong>API и документация</strong></td>
     <td valign="middle">
-      <img align="middle" alt="Spring Security" src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white">
-      <img align="middle" alt="JWT" src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white">
+      <img align="middle" alt="REST API" src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge">
+      <img align="middle" alt="Springdoc OpenAPI" src="https://img.shields.io/badge/Springdoc_OpenAPI-6DB33F?style=for-the-badge&logo=spring&logoColor=white">
+      <img align="middle" alt="Swagger UI" src="https://img.shields.io/badge/Swagger_UI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black">
     </td>
   </tr>
   <tr>
@@ -62,14 +70,6 @@
       <img align="middle" alt="MapStruct" src="https://img.shields.io/badge/MapStruct-E34F26?style=for-the-badge">
       <img align="middle" alt="Lombok" src="https://img.shields.io/badge/Lombok-BC1C2C?style=for-the-badge">
       <img align="middle" alt="Apache Tika" src="https://img.shields.io/badge/Apache_Tika-D22128?style=for-the-badge&logo=apache&logoColor=white">
-    </td>
-  </tr>
-  <tr>
-    <td valign="middle"><strong>API и документация</strong></td>
-    <td valign="middle">
-      <img align="middle" alt="REST API" src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge">
-      <img align="middle" alt="Springdoc OpenAPI" src="https://img.shields.io/badge/Springdoc_OpenAPI-6DB33F?style=for-the-badge&logo=spring&logoColor=white">
-      <img align="middle" alt="Swagger UI" src="https://img.shields.io/badge/Swagger_UI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black">
     </td>
   </tr>
   <tr>
