@@ -1,5 +1,5 @@
 <h1 align="center">Мария Колыванова</h1>
-<p align="center">Java backend-разработчик</p>
+<p align="center">Java Backend Developer</p>
 
 <p align="center">
     <a href="mailto:maria_kolyvanova@bk.ru">
