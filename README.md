@@ -39,7 +39,7 @@
     <td valign="middle"><strong>Фреймворки</strong></td>
     <td valign="middle">
       <img align="middle" alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
-      <img align="middle" alt="Spring Web" src="https://img.shields.io/badge/Spring_Web-6DB33F?style=for-the-badge&logo=spring&logoColor=white">
+      <img align="middle" alt="Spring MVC" src="https://img.shields.io/badge/Spring_MVC-6DB33F?style=for-the-badge&logo=spring&logoColor=white">
       <img align="middle" alt="Spring Data JPA" src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white">
     </td>
   </tr>
